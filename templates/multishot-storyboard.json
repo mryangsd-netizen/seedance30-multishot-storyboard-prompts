@@ -1,0 +1,22 @@
+{
+  "workspace": "https://seedance30.com/",
+  "format": "16:9",
+  "audio_sync": true,
+  "shots": [
+    {
+      "beat": "0-5s",
+      "camera": "slow dolly-in 35mm",
+      "action": "establishing wide shot with ambient city rain"
+    },
+    {
+      "beat": "5-10s",
+      "camera": "medium close-up",
+      "action": "character maintains consistent wardrobe and delivers short line"
+    },
+    {
+      "beat": "10-15s",
+      "camera": "steady pull-back",
+      "action": "scene resolution with synchronized ambient SFX"
+    }
+  ]
+}
